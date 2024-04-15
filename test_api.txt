@@ -1,0 +1,1 @@
+/home/hesni/chexnet_master_unzip/chexnet-master/test_image_for_api_de.png 0 0 0 0 1 0 0 0 0 0 0 0 0 0
